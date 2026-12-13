@@ -215,37 +215,37 @@ for measurements and [FMA fallback limitations](#limitations).
 
 - Reusable expression kernels have no general N-D execution interface accepting
   per-input shape layouts and signed/zero strides. Tensor adapters pack irregular
-  inputs or use row batches: [N-D expression interface](https://github.com/communal-software/trivial-simd/issues/88).
+  inputs or use row batches: [N-D expression interface](https://github.com/takeiteasy/trivial-simd/issues/88).
 - Transcendental math uses scalar system routines. See its
   [numerical and execution limitations](kernel-transcendentals.md#limitations).
 - Numeric selection reducers retain scalar execution where native complete calls
   do not meet their measured gates. See [selection-reducer limitations](mask-reducers.md#limitations).
   Further SBCL mask coverage is tracked in
-  [#68](https://github.com/communal-software/trivial-simd/issues/68).
+  [#68](https://github.com/takeiteasy/trivial-simd/issues/68).
 - NaNs, infinities, non-default rounding modes, and floating-point traps may
   behave differently by backend. See the
-  [IEEE consistency ticket](https://github.com/communal-software/trivial-simd/issues/33).
+  [IEEE consistency ticket](https://github.com/takeiteasy/trivial-simd/issues/33).
 - ARM64 scalar FMA uses guarded compiler versions; other versions use optional
   C helpers or exact arithmetic. See [ARM64 FMA limitations](arm64-fma.md#limitations).
 - A native program supports at most 65,536 simultaneous scratch slots; exceeding
   this limit signals an error when defining the kernel. See the
-  [scratch addressing ticket](https://github.com/communal-software/trivial-simd/issues/32).
+  [scratch addressing ticket](https://github.com/takeiteasy/trivial-simd/issues/32).
 - Spilling kernels allocate scratch storage on each native call. See the
   spill storage evaluation.
 - Native call setup dominates short reductions; specialised bulk `dot` may
   be faster for `sum(a*b)`. See the
-  [call setup ticket](https://github.com/communal-software/trivial-simd/issues/34).
+  [call setup ticket](https://github.com/takeiteasy/trivial-simd/issues/34).
 - Nested mask reductions are unsupported. Multi-pass kernels recompute vector
   intermediates; see [pass execution limitations](kernel-passes.md#limitations).
 - Native reducers other than `sum` evaluate a block before reducing it; see the
-  [fused reducers ticket](https://github.com/communal-software/trivial-simd/issues/48).
+  [fused reducers ticket](https://github.com/takeiteasy/trivial-simd/issues/48).
   SBCL `minimum`, `maximum`, `argmin` and `argmax` use scalar loops
-  ([#46](https://github.com/communal-software/trivial-simd/issues/46)), as does single-float
-  `nrm2` ([#47](https://github.com/communal-software/trivial-simd/issues/47)).
+  ([#46](https://github.com/takeiteasy/trivial-simd/issues/46)), as does single-float
+  `nrm2` ([#47](https://github.com/takeiteasy/trivial-simd/issues/47)).
 - ECL's first native call for each setup signature includes helper compilation,
   costing hundreds of milliseconds. Cold compilation for different signatures
   is serialized. See the
-  [concurrent compilation ticket](https://github.com/communal-software/trivial-simd/issues/36).
+  [concurrent compilation ticket](https://github.com/takeiteasy/trivial-simd/issues/36).
 - SBCL kernels are generated only on x86-64 with `sb-simd`.
 
 [^overlap]: Each shifted, overlapping input costs one Lisp copy of its slice per

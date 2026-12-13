@@ -47,11 +47,11 @@ combination use scalar execution. SBCL numeric mask reducers remain scalar.
 ## Limitations
 
 - The native reducer evaluates blocks before the final reduction. Fusion is
-  tracked in [#48](https://github.com/communal-software/trivial-simd/issues/48).
+  tracked in [#48](https://github.com/takeiteasy/trivial-simd/issues/48).
 - General SBCL mask-reducer integration is tracked in
-  [#68](https://github.com/communal-software/trivial-simd/issues/68).
+  [#68](https://github.com/takeiteasy/trivial-simd/issues/68).
 - Repeated pure subexpressions retain their VM work; sharing is tracked in
-  [#70](https://github.com/communal-software/trivial-simd/issues/70).
+  [#70](https://github.com/takeiteasy/trivial-simd/issues/70).
 - NaNs, infinities and non-default floating-point modes retain the
   [kernel numerical limitations](kernels.md#limitations).
 

@@ -80,7 +80,7 @@ Floating-point `any`/`all` kernels retain scalar short-circuit evaluation.
 Expressions whose packed
 execution could evaluate an erroneous unselected branch or a later operand of
 `any`/`all` also retain scalar execution. Further SBCL coverage is tracked in
-[#68](https://github.com/communal-software/trivial-simd/issues/68).
+[#68](https://github.com/takeiteasy/trivial-simd/issues/68).
 Mask kernels follow the [kernel overlap rule](kernels.md#overlap); shifted
 overlap in bulk mask operations follows the [bulk snapshot rules](api.md#overlap).
 Floating-point comparisons follow the [IEEE consistency limitation](kernels.md#limitations).

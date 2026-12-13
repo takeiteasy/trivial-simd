@@ -23,7 +23,7 @@ Single-row decode uses four-output tiles. The [wider-tile profile](encoded-decod
 
 ## Native x86-64
 
-Intel Xeon 6973P-C GitHub runner, SBCL 2.6.9, native pointer access; the same matrix size and five-process method. Encoded matmul uses SSE2; the native BLAS comparison uses its available AVX/FMA path. [Raw measurements](benchmark-runs/2026-10-12-encoded-matmul-linux.txt) and [profile run](https://github.com/communal-software/trivial-simd/actions/runs/38310528630).
+Intel Xeon 6973P-C GitHub runner, SBCL 2.6.9, native pointer access; the same matrix size and five-process method. Encoded matmul uses SSE2; the native BLAS comparison uses its available AVX/FMA path. [Raw measurements](benchmark-runs/2026-10-12-encoded-matmul-linux.txt) and [profile run](https://github.com/takeiteasy/trivial-simd/actions/runs/38310528630).
 
 | Encoding | Activation rows | Direct matmul | Convert 256 rows + BLAS |
 |---|---:|---:|---:|
@@ -59,7 +59,7 @@ The manual **Encoded matmul profile** workflow runs the same profile in five fre
 
 ## Limitations
 
-Large activation batches reread weights per activation tile. These kernels do not replace a cache-blocked GEMM for every batch size. Measurements use one matrix size and finite constant operands; they do not establish performance for every inference workload or CPU. Large-batch cache blocking and guarded x86 F16C/AVX paths are tracked in [#74](https://github.com/communal-software/trivial-simd/issues/74).
+Large activation batches reread weights per activation tile. These kernels do not replace a cache-blocked GEMM for every batch size. Measurements use one matrix size and finite constant operands; they do not establish performance for every inference workload or CPU. Large-batch cache blocking and guarded x86 F16C/AVX paths are tracked in [#74](https://github.com/takeiteasy/trivial-simd/issues/74).
 
 [^method]: Each process checks outputs and reports a warmed median of three calibrated batches. Timings include Lisp validation, pinning and native calls. Weights contain encoded 1.0 and activations contain f32 0.5. The BLAS comparison uses trivial-simd's native GEMM, rather than an external system BLAS.
 [^allocation]: The SBCL allocation sample covers 32 calls and excludes foreign memory. Small metadata allocations can fall below the counter's reporting granularity; a zero sample does not prove that a call allocates no Lisp objects.

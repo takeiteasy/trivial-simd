@@ -150,7 +150,7 @@ These complete-call measurements do not establish inference-level speedups.
 - Specialized float transfers require complete-call admission on each
   architecture. Other types and unqualified layouts use general memory-lane
   assembly. The admission scope is recorded in
-  [#77](https://github.com/communal-software/trivial-simd/issues/77).
+  [#77](https://github.com/takeiteasy/trivial-simd/issues/77).
 - Non-native backends retain gathering or view staging for non-unit strides.
 - Integer division and exact conversions unsupported by native packs use scalar
   evaluation. Complex square roots, reciprocals, magnitudes and norms use direct

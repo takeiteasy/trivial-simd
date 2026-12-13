@@ -41,6 +41,6 @@ Each inference case uses one warmup and the median of three calls, with full col
 
 This is one Apple M1 with 8 GiB RAM, macOS 15.7.5 and SBCL 2.6.8. Two unrelated CPU-bound jobs remain active. The primitive sweeps use rotating in-process comparisons, while model comparisons use alternating fresh processes. These measurements do not establish performance on other machines, formats, contexts or threading settings.
 
-The Llama control is memory-limited and supplies no valid candidate comparison. Admission of the narrow candidate requires sufficiently free memory and a controlled cross-model measurement: [#87](https://github.com/communal-software/trivial-simd/issues/87). The runtime stays unchanged while that validation is pending.
+The Llama control is memory-limited and supplies no valid candidate comparison. Admission of the narrow candidate requires sufficiently free memory and a controlled cross-model measurement: [#87](https://github.com/takeiteasy/trivial-simd/issues/87). The runtime stays unchanged while that validation is pending.
 
 [^paired]: Each pair reports `100 × (1 − candidate/baseline)`. The table uses the median paired reduction; independent timing medians can give a different ratio. No accepted Qwen sample is discarded. The primitive comparisons use three calibrated batches per cell after warmup, with a minimum batch duration of 20 ms.

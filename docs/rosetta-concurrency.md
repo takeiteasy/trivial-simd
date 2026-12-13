@@ -131,9 +131,9 @@ failure is absent.[^environment]
 
 The root cause of an intermittent host register-state assertion is unconfirmed.
 Passing retries do not establish a Rosetta fix; investigation remains tracked
-by [#60](https://github.com/communal-software/trivial-simd/issues/60).[^assertion]
+by [#60](https://github.com/takeiteasy/trivial-simd/issues/60).[^assertion]
 Cold compilation, suite setup and lifetime overhead remain tracked separately
-by [#56](https://github.com/communal-software/trivial-simd/issues/56). These macOS checks do
+by [#56](https://github.com/takeiteasy/trivial-simd/issues/56). These macOS checks do
 not establish the cause of a Linux CCL stall. The cancelled overlap validation
 also shows slow Rosetta execution with substantial exception handling in its
 sample; its cause is unconfirmed.

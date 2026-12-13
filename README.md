@@ -19,17 +19,10 @@ fallback.
 
 ## Installation
 
-From the takeiteasy Quicklisp dist, which is served over HTTPS so Quicklisp needs [ql-https](https://github.com/communal-software/ql-dist#install):
-
-```lisp
-(ql-dist:install-dist "https://takeiteasy.github.io/ql-dist/dist/takeiteasy.txt")
-(ql:quickload :trivial-simd)
-```
-
-Or clone into Quicklisp's local-projects:
+Clone into Quicklisp's local-projects:
 
 ```sh
-git clone https://github.com/communal-software/trivial-simd ~/quicklisp/local-projects/trivial-simd
+git clone https://github.com/takeiteasy/trivial-simd ~/quicklisp/local-projects/trivial-simd
 ```
 
 ## Backends
@@ -100,16 +93,16 @@ supported yet. Blank is not planned.
 | Linux ARM64 | X | H | X |
 | macOS ARM64[^macos-local] | L | L | L |
 | macOS x86-64[^macos-local] | L | L | L |
-| Windows x86-64 | X | [P](https://github.com/communal-software/trivial-simd/issues/27) | [P](https://github.com/communal-software/trivial-simd/issues/28) |
+| Windows x86-64 | X | [P](https://github.com/takeiteasy/trivial-simd/issues/27) | [P](https://github.com/takeiteasy/trivial-simd/issues/28) |
 | Windows ARM64 | X | | |
-| [FreeBSD](https://github.com/communal-software/trivial-simd/issues/14) | P | P | P |
-| [OpenBSD](https://github.com/communal-software/trivial-simd/issues/15) | P | | P |
-| [NetBSD](https://github.com/communal-software/trivial-simd/issues/16) | P | | P |
-| [Android](https://github.com/communal-software/trivial-simd/issues/17) | | | P |
-| [iOS](https://github.com/communal-software/trivial-simd/issues/18) | | | P |
+| [FreeBSD](https://github.com/takeiteasy/trivial-simd/issues/14) | P | P | P |
+| [OpenBSD](https://github.com/takeiteasy/trivial-simd/issues/15) | P | | P |
+| [NetBSD](https://github.com/takeiteasy/trivial-simd/issues/16) | P | | P |
+| [Android](https://github.com/takeiteasy/trivial-simd/issues/17) | | | P |
+| [iOS](https://github.com/takeiteasy/trivial-simd/issues/18) | | | P |
 
 Planned implementations:
-[ABCL](https://github.com/communal-software/trivial-simd/issues/19), [CLISP](https://github.com/communal-software/trivial-simd/issues/20), [Clasp](https://github.com/communal-software/trivial-simd/issues/21), [CMUCL](https://github.com/communal-software/trivial-simd/issues/22), [MKCL](https://github.com/communal-software/trivial-simd/issues/23), [LispWorks](https://github.com/communal-software/trivial-simd/issues/24), [Allegro CL](https://github.com/communal-software/trivial-simd/issues/25), [JSCL](https://github.com/communal-software/trivial-simd/issues/26) (Node and browsers), [GCL](https://github.com/communal-software/trivial-simd/issues/29).
+[ABCL](https://github.com/takeiteasy/trivial-simd/issues/19), [CLISP](https://github.com/takeiteasy/trivial-simd/issues/20), [Clasp](https://github.com/takeiteasy/trivial-simd/issues/21), [CMUCL](https://github.com/takeiteasy/trivial-simd/issues/22), [MKCL](https://github.com/takeiteasy/trivial-simd/issues/23), [LispWorks](https://github.com/takeiteasy/trivial-simd/issues/24), [Allegro CL](https://github.com/takeiteasy/trivial-simd/issues/25), [JSCL](https://github.com/takeiteasy/trivial-simd/issues/26) (Node and browsers), [GCL](https://github.com/takeiteasy/trivial-simd/issues/29).
 
 [^macos-local]: macOS testing is local only. ARM64 scripts use installed SBCL 2.6.8,
     ECL 26.5.5, and CCL `v1.13-459-g690ff7ea`; x86-64 scripts use cached
@@ -124,15 +117,15 @@ Planned implementations:
 | x86-64 SSE2 | X | X | X |
 | x86-64 AVX+FMA (real BLAS) | | X | |
 | ARM64 NEON | | X | X |
-| [x86-64 AVX2](https://github.com/communal-software/trivial-simd/issues/6) | | P | |
-| [x86-64 AVX-512](https://github.com/communal-software/trivial-simd/issues/7) | | P | |
-| [ARM64 SVE/SVE2](https://github.com/communal-software/trivial-simd/issues/8) | | P | |
-| [ARM64 SBCL SIMD](https://github.com/communal-software/trivial-simd/issues/30) | P | | |
-| [x86-32 SSE2](https://github.com/communal-software/trivial-simd/issues/9) | | P | |
-| [ARMv7 NEON](https://github.com/communal-software/trivial-simd/issues/10) | | P | |
-| [RISC-V Vector](https://github.com/communal-software/trivial-simd/issues/11) | | P | |
-| [PowerPC VSX](https://github.com/communal-software/trivial-simd/issues/12) | | P | |
-| [WebAssembly SIMD128](https://github.com/communal-software/trivial-simd/issues/13) | | P | |
+| [x86-64 AVX2](https://github.com/takeiteasy/trivial-simd/issues/6) | | P | |
+| [x86-64 AVX-512](https://github.com/takeiteasy/trivial-simd/issues/7) | | P | |
+| [ARM64 SVE/SVE2](https://github.com/takeiteasy/trivial-simd/issues/8) | | P | |
+| [ARM64 SBCL SIMD](https://github.com/takeiteasy/trivial-simd/issues/30) | P | | |
+| [x86-32 SSE2](https://github.com/takeiteasy/trivial-simd/issues/9) | | P | |
+| [ARMv7 NEON](https://github.com/takeiteasy/trivial-simd/issues/10) | | P | |
+| [RISC-V Vector](https://github.com/takeiteasy/trivial-simd/issues/11) | | P | |
+| [PowerPC VSX](https://github.com/takeiteasy/trivial-simd/issues/12) | | P | |
+| [WebAssembly SIMD128](https://github.com/takeiteasy/trivial-simd/issues/13) | | P | |
 
 A scalar fallback compiling on an unlisted target does not establish tested
 SIMD support. See [backend coverage](docs/backends.md#limitations).

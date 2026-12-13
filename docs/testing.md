@@ -664,7 +664,7 @@ input-before-write semantics, including dtype-changing aliases into pinned array
 ## Limitations
 
 CCL x86-64 test setup and large data coercion remain costly under Rosetta,
-tracked in [#56](https://github.com/communal-software/trivial-simd/issues/56).
+tracked in [#56](https://github.com/takeiteasy/trivial-simd/issues/56).
 Rosetta CCL also intermittently asserts or waits during register-state/thread
 handling, including a library-independent arithmetic reproducer; this is
-tracked in [#60](https://github.com/communal-software/trivial-simd/issues/60).
+tracked in [#60](https://github.com/takeiteasy/trivial-simd/issues/60).

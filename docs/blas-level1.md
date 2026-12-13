@@ -82,7 +82,7 @@ to avoid overflow and underflow from raw squares. Mutators return the modified
 vector; `swap` returns both vectors.
 
 Generic calls follow the [bulk overlap rules](api.md#overlap). Their names and
-arguments match [cl-gpu/blas](https://github.com/communal-software/cl-gpu/blob/trunk/docs/blas.md),
+arguments match [cl-gpu/blas](https://github.com/takeiteasy/cl-gpu/blob/trunk/docs/blas.md),
 with CPU storage and snapshot behavior. Run the
 [encoded example](../examples/blas-encoded.lisp) for arithmetic and reductions.
 
@@ -96,7 +96,7 @@ backend, so CPU and GPU results may differ in their last bits.
 
 Complex `asum` and `i?amax` and the real-factor scales `csscal` and `zdscal` use
 scalar loops; native complex reductions are tracked by
-[#45](https://github.com/communal-software/trivial-simd/issues/45). Nonunit core
+[#45](https://github.com/takeiteasy/trivial-simd/issues/45). Nonunit core
 increments use [direct strided execution](strided-performance.md) on `:native`;
 other backends retain staging. Core calls apply the
 [bulk overlap rules](api.md#overlap); other BLAS routines retain the

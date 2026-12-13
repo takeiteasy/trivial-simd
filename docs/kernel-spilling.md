@@ -85,9 +85,9 @@ workloads and cache prototype.
   storage evaluation records
   the measured decision.
 - Bytecode scratch indexes support at most 65,536 simultaneous slots. See the
-  [scratch addressing ticket](https://github.com/communal-software/trivial-simd/issues/32).
+  [scratch addressing ticket](https://github.com/takeiteasy/trivial-simd/issues/32).
 - Setup dominates short non-spilling reductions. See the
-  [call setup ticket](https://github.com/communal-software/trivial-simd/issues/34).
+  [call setup ticket](https://github.com/takeiteasy/trivial-simd/issues/34).
 
 [^selection]: Branch masks occupy two numeric scratch slots per live selection.
     Spill/reload writes preserve inactive lanes. See [selection reductions](mask-reducers.md).

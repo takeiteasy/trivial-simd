@@ -57,7 +57,7 @@ other arithmetic types or general expression compilation.
   additive decomposition or a guaranteed lower bound.
 - The packed SBCL prototype is a benchmark, not a supported execution path.
   Compiler integration is tracked in
-  [#57](https://github.com/communal-software/trivial-simd/issues/57).
+  [#57](https://github.com/takeiteasy/trivial-simd/issues/57).
 - Native x86-64 integer preparation uses typed source loops. Additional packed
   conversion primitives are tracked in
   the conversion and mask vectorization work.

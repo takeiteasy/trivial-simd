@@ -171,9 +171,9 @@ Sharing does not cross lazy branch transitions; see the
 cover Apple M1; physical x86 performance is unmeasured.
 
 Remaining conversion pairs, exceptional encoded lanes and platform-specific
-size gates are tracked in [#67](https://github.com/communal-software/trivial-simd/issues/67).
+size gates are tracked in [#67](https://github.com/takeiteasy/trivial-simd/issues/67).
 Additional in-process SBCL conversions and 64-bit masks are tracked in
-[#68](https://github.com/communal-software/trivial-simd/issues/68).
+[#68](https://github.com/takeiteasy/trivial-simd/issues/68).
 Local CCL x86-64 verification is subject to the
 [Rosetta testing limitations](testing.md#limitations).
 

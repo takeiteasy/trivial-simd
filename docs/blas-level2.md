@@ -74,8 +74,8 @@ from about 1,000 elements.[^native]
 
 Complex routines and band, packed, and symmetric routines are scalar Lisp
 loops. Native kernels are tracked by
-[#38](https://github.com/communal-software/trivial-simd/issues/38) (complex) and
-[#39](https://github.com/communal-software/trivial-simd/issues/39) (band and packed).
+[#38](https://github.com/takeiteasy/trivial-simd/issues/38) (complex) and
+[#39](https://github.com/takeiteasy/trivial-simd/issues/39) (band and packed).
 Shared input/output
 storage follows the [overlap limitation](api.md#limitations).
 

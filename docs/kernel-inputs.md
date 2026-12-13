@@ -126,7 +126,7 @@ costs.
 - Packed quantization formats require decoding before the kernel call.
 - Float inputs do not convert between precisions.
 - Declared-input kernels use scalar Lisp loops under `:sbcl`; compiler
-  integration is tracked in [#57](https://github.com/communal-software/trivial-simd/issues/57).
+  integration is tracked in [#57](https://github.com/takeiteasy/trivial-simd/issues/57).
 - Native x86-64 integer preparation uses typed source loops. Additional packed
   conversion primitives are tracked in
   the conversion and mask vectorization work.

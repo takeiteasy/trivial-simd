@@ -84,7 +84,7 @@ See [the measurement method](encoded-matmul-performance.md).
 
 CCL runs require local verification. Remaining x86-64 CCL test setup and
 lifetime-stress overhead is tracked in
-[#56](https://github.com/communal-software/trivial-simd/issues/56).
+[#56](https://github.com/takeiteasy/trivial-simd/issues/56).
 
 [^focus]: Paths matching `native/`, `native.lisp`, `backends.lisp`,
     `kernel.lisp`, `kernel-math.lisp`, `kernel-fma-arm64.lisp`,
