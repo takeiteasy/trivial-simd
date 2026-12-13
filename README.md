@@ -1,6 +1,10 @@
 # trivial-simd
 
+> [!WARNING]
 > **Work in progress.** This project is under development; expect missing features and breaking changes.
+
+> [!NOTE]
+> This project was made largely or entirely with AI.
 
 Bulk SIMD arithmetic and BLAS for Common Lisp float and fixed-width integer
 vectors. It uses SBCL SIMD where available, a small C library, or a pure Lisp
